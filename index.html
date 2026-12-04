@@ -1,0 +1,653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoGear | Motorcycle Parts & Accessories</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <a href="#home" class="brand">
+            <div class="brand-mark">MG</div>
+            <div>
+                MOTOGEAR
+                <small>MOTORCYCLE PARTS & ACCESSORIES</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle" type="button">☰</button>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#shop">SHOP</a>
+            <a href="#orders">MY ORDERS</a>
+            <a href="#about">ABOUT</a>
+
+            <button class="cart-nav" type="button">
+                MY CART <span id="cartCount">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MOTOGEAR</p>
+
+            <h1>
+                RIDE WITH<br>
+                <span>CONFIDENCE.</span>
+            </h1>
+
+            <p class="hero-copy">
+                Find quality motorcycle parts and accessories
+                for your next adventure. Get the best products
+                for your motorcycle at affordable prices.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#shop" class="btn btn-primary">
+                    SHOP NOW →
+                </a>
+
+                <a href="#about" class="text-link">
+                    LEARN MORE
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <strong>100+</strong>
+                    <span>PRODUCTS</span>
+                </div>
+
+                <div>
+                    <strong>500+</strong>
+                    <span>HAPPY RIDERS</span>
+                </div>
+
+                <div>
+                    <strong>100%</strong>
+                    <span>QUALITY</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <img
+                src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1200"
+                alt="Motorcycle on the road">
+
+            <div class="hero-circle"></div>
+
+            <div class="hero-tag">
+                RIDE WITH STYLE
+                <br>
+                <b>MOTO GEAR</b>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+
+        <div>
+            <span class="benefit-icon">🚚</span>
+            <p>
+                <b>FAST DELIVERY</b>
+                <small>Quick and reliable shipping</small>
+            </p>
+        </div>
+
+        <div>
+            <span class="benefit-icon">✓</span>
+            <p>
+                <b>QUALITY PRODUCTS</b>
+                <small>Reliable motorcycle products</small>
+            </p>
+        </div>
+
+        <div>
+            <span class="benefit-icon">🔒</span>
+            <p>
+                <b>SECURE ORDERING</b>
+                <small>Simple and convenient checkout</small>
+            </p>
+        </div>
+
+    </section>
+
+    <!-- SHOP SECTION -->
+    <section class="section" id="shop">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">OUR COLLECTION</p>
+                <h2>SHOP <span>PRODUCTS.</span></h2>
+                <p class="muted">
+                    Find the right parts and accessories for your ride.
+                </p>
+            </div>
+
+            <div class="shop-tools">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="productSearch"
+                        placeholder="Search products...">
+                </div>
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Helmets">Helmets</option>
+                    <option value="Parts">Parts</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Riding Gear">Riding Gear</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="category-pills">
+            <button class="pill selected" type="button">ALL PRODUCTS</button>
+            <button class="pill" type="button">HELMETS</button>
+            <button class="pill" type="button">PARTS</button>
+            <button class="pill" type="button">ACCESSORIES</button>
+            <button class="pill" type="button">RIDING GEAR</button>
+        </div>
+
+        <!-- PRODUCT GRID -->
+        <div class="product-grid" id="productGrid">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?w=600"
+                        alt="Motorcycle helmet">
+                    <span class="product-tag">BEST SELLER</span>
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Helmets</span>
+                    <h3>Full Face Helmet</h3>
+                    <p class="product-description">
+                        Durable helmet with comfortable interior.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱2,500</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Full Face Helmet', 2500)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600"
+                        alt="Motorcycle accessories">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Parts</span>
+                    <h3>Motorcycle Brake Disc</h3>
+                    <p class="product-description">
+                        Durable brake disc for reliable braking.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱1,800</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Motorcycle Brake Disc', 1800)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600"
+                        alt="Motorcycle tire">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Parts</span>
+                    <h3>Motorcycle Tire</h3>
+                    <p class="product-description">
+                        Strong tire for a smooth riding experience.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱3,200</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Motorcycle Tire', 3200)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600"
+                        alt="Motorcycle gloves">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Riding Gear</span>
+                    <h3>Riding Gloves</h3>
+                    <p class="product-description">
+                        Comfortable gloves for everyday riding.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱650</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Riding Gloves', 650)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600"
+                        alt="Motorcycle side mirror">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3>Side Mirror</h3>
+                    <p class="product-description">
+                        Stylish and practical motorcycle mirrors.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱450</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Side Mirror', 450)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600"
+                        alt="Motorcycle exhaust">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Parts</span>
+                    <h3>Motorcycle Exhaust</h3>
+                    <p class="product-description">
+                        Quality exhaust system for your motorcycle.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱2,800</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Motorcycle Exhaust', 2800)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 7 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?w=600"
+                        alt="Motorcycle jacket">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Riding Gear</span>
+                    <h3>Riding Jacket</h3>
+                    <p class="product-description">
+                        Protective and comfortable riding jacket.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱2,100</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Riding Jacket', 2100)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 8 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600"
+                        alt="Motorcycle LED light">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3>LED Headlight</h3>
+                    <p class="product-description">
+                        Bright lighting for better road visibility.
+                    </p>
+
+                    <div class="product-bottom">
+                        <span class="price">₱950</span>
+                        <button class="add-btn"
+                            onclick="addToCart('LED Headlight', 950)">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="empty-state hidden" id="emptyProducts">
+            No products found.
+        </p>
+
+    </section>
+
+    <!-- PROMOTION -->
+    <section class="promo">
+        <div>
+            <p class="eyebrow">SPECIAL OFFER</p>
+            <h2>GEAR UP.<br><span>RIDE BETTER.</span></h2>
+            <p>Find quality motorcycle products at affordable prices.</p>
+            <a href="#shop" class="btn btn-light">EXPLORE PRODUCTS →</a>
+        </div>
+
+        <div class="promo-number">
+            MG<span>®</span>
+        </div>
+    </section>
+
+    <!-- ORDER MANAGEMENT -->
+    <section class="section orders-section" id="orders">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">TRANSACTION RECORDS</p>
+                <h2>MY <span>ORDERS.</span></h2>
+                <p class="muted">
+                    View your motorcycle parts and accessories orders.
+                </p>
+            </div>
+
+            <div class="search-box order-search">
+                <span>⌕</span>
+                <input type="search"
+                    id="orderSearch"
+                    placeholder="Search orders...">
+            </div>
+        </div>
+
+        <div class="order-summary">
+            <div class="summary-card">
+                <span>TOTAL ORDERS</span>
+                <strong id="totalOrders">0</strong>
+            </div>
+
+            <div class="summary-card">
+                <span>PENDING ORDERS</span>
+                <strong id="pendingOrders">0</strong>
+            </div>
+
+            <div class="summary-card">
+                <span>COMPLETED ORDERS</span>
+                <strong id="completedOrders">0</strong>
+            </div>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Products</th>
+                        <th>Total Amount</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="orderTableBody">
+                    <tr>
+                        <td colspan="7" class="empty-state">
+                            No orders available yet.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="section about-section" id="about">
+
+        <div class="about-copy">
+            <p class="eyebrow">WHO WE ARE</p>
+
+            <h2>ABOUT <span>MOTOGEAR.</span></h2>
+
+            <p>
+                MotoGear is an online motorcycle parts and accessories
+                shop dedicated to providing riders with quality products
+                at affordable prices.
+            </p>
+
+            <p>
+                Our goal is to make shopping for motorcycle parts easy,
+                convenient, and accessible. Whether you need replacement
+                parts, riding gear, or motorcycle accessories, MotoGear
+                is here to help.
+            </p>
+
+            <a href="#shop" class="text-link">SHOP WITH US →</a>
+        </div>
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900"
+                alt="Motorcycle adventure">
+        </div>
+
+    </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="brand footer-brand">
+            <div class="brand-mark">MG</div>
+            <div>
+                MOTOGEAR
+                <small>MOTORCYCLE PARTS & ACCESSORIES</small>
+            </div>
+        </div>
+
+        <p>© 2026 MotoGear. All Rights Reserved.</p>
+
+        <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div class="overlay hidden" id="cartOverlay"></div>
+
+    <!-- SHOPPING CART -->
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="drawer-head">
+            <h2>YOUR SHOPPING CART</h2>
+            <button class="icon-btn" id="closeCart" type="button">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-state">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="total-line">
+                <span>Total Amount</span>
+                <strong id="cartTotal">₱0</strong>
+            </div>
+
+            <p class="muted tiny">
+                Shipping fees may apply.
+            </p>
+
+            <button class="btn btn-primary full"
+                id="checkoutBtn" type="button">
+                PROCEED TO CHECKOUT →
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-backdrop hidden" id="checkoutModal">
+
+        <div class="modal">
+
+            <div class="modal-head">
+                <h2>CHECKOUT</h2>
+                <button class="icon-btn"
+                    id="closeCheckout" type="button">×</button>
+            </div>
+
+            <form id="checkoutForm" onsubmit="placeOrder(event)">
+
+                <p class="eyebrow">CUSTOMER INFORMATION</p>
+
+                <label>
+                    Full Name
+                    <input type="text"
+                        id="customerName"
+                        placeholder="Enter your full name"
+                        required>
+                </label>
+
+                <div class="form-grid">
+                    <label>
+                        Phone Number
+                        <input type="tel"
+                            id="customerPhone"
+                            placeholder="09XXXXXXXXX"
+                            required>
+                    </label>
+
+                    <label>
+                        Email Address
+                        <input type="email"
+                            id="customerEmail"
+                            placeholder="Enter your email">
+                    </label>
+                </div>
+
+                <label>
+                    Complete Delivery Address
+                    <textarea id="customerAddress"
+                        rows="3"
+                        placeholder="Enter your delivery address"
+                        required></textarea>
+                </label>
+
+                <label>
+                    Payment Method
+                    <select id="paymentMethod" required>
+                        <option value="">Select payment method</option>
+                        <option value="Cash on Delivery">Cash on Delivery</option>
+                        <option value="GCash">GCash</option>
+                        <option value="Bank Transfer">Bank Transfer</option>
+                    </select>
+                </label>
+
+                <div class="checkout-total">
+                    <span>Total Payment</span>
+                    <strong id="checkoutTotal">₱0</strong>
+                </div>
+
+                <p class="form-note">
+                    Please check your information before submitting
+                    your order.
+                </p>
+
+                <button type="submit"
+                    class="btn btn-primary full">
+                    PLACE MY ORDER →
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- ORDER RECEIPT -->
+    <div class="modal-backdrop hidden" id="receiptModal">
+        <div class="modal receipt-modal">
+
+            <div class="success-mark">✓</div>
+
+            <p class="eyebrow">ORDER CONFIRMED</p>
+
+            <h2>THANK YOU FOR YOUR ORDER!</h2>
+
+            <p class="muted">
+                Your MotoGear order has been submitted successfully.
+            </p>
+
+            <div class="receipt-content" id="receiptContent">
+                Order details will appear here.
+            </div>
+
+            <div class="receipt-actions">
+                <button class="btn btn-primary"
+                    id="closeReceipt" type="button">
+                    CONTINUE SHOPPING
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- NOTIFICATION -->
+    <div class="toast" id="toast"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="app.js"></script>
+
+</body>
+</html>
